@@ -1,0 +1,73 @@
+Assignment: Data Transformation in ETL
+
+
+
+Question 1: Define Data Transformation in ETL and explain why it is important. 
+
+>	Data transformation in ETL is the process of converting raw extracted data into a structured, 
+	consistent, and usable format. It includes cleaning, filtering, aggregating, and reshaping data so that it matches the target system’s requirements. 
+	Transformation is important because raw data is often inconsistent, incomplete, or incompatible with the destination system. Without transformation, 
+	analytics and reporting would be inaccurate or misleading.
+
+Question 2: List any four common activities involved in Data Cleaning.
+
+>	Removing duplicate records.
+
+>	Handling missing values.
+
+>	Correcting inconsistent formats (e.g., date formats).
+
+>	Standardizing categorical values (e.g., “M” → “Male”).
+
+
+Question 3: What is the difference between Normalization and Standardization?
+
+>	Normalization scales values into a fixed range, usually between 0 and 1. 
+	It is useful when features have very different scales and you want them comparable.
+
+>	Standardization rescales data so that it has a mean of 0 and a standard deviation of 1. 
+	It is useful when data needs to follow a normal distribution for statistical models.
+
+Question 4: A dataset has missing values in the “Age” column. Suggest two techniques to handle this and explain when they should be used.
+
+>	Mean/Median Imputation: Replace missing values with the average or median age. Best used when missing values are few and the distribution is not heavily skewed.
+
+>	Predictive Imputation: Use regression or machine learning models to estimate missing ages. Best used when missing values are significant and other variables can help predict age.
+
+
+Question 5: Convert the following inconsistent “Gender” entries into a standardized format
+(“Male”, “Female”): ["M", "male", "F", "Female", "MALE", "f"]
+
+>	Standardized output: ["Male", "Male", "Female", "Female", "Male", "Female"]
+
+
+Question 6: What is One-Hot Encoding? Give an example with the categories: “Red, Blue, Green”.
+
+>	One-hot encoding is a technique used to convert categorical variables into binary vectors. Each category is represented by a separate column with values 0 or 1.
+	Example:
+	Red → [1, 0, 0]
+	Blue → [0, 1, 0]
+	Green → [0, 0, 1]
+
+Question 7: Explain the difference between Data Integration and Data Mapping in ETL.
+
+>	Data Integration: Combining data from multiple sources into a unified view. Example: merging customer data from CRM and ERP systems.   
+
+>	Data Mapping: Defining how fields from source systems correspond to fields in the target system. Example: mapping “Cust_ID” in source to “CustomerID” in destination.
+
+
+Question 8: Explain why Z-score Standardization is preferred over Min-Max Scaling when outliers exist. 
+
+>	Z-score standardization reduces the impact of outliers because it centers data around the mean and scales by standard deviation. 
+	Min-Max scaling compresses all values into a fixed range, which can distort the distribution if extreme outliers are present. 
+	Therefore, Z-score is more robust when datasets contain unusual or extreme values. 
+
+
+
+
+
+
+
+
+
+
